@@ -1,15 +1,18 @@
 # APIService Wiki
 
-## Game spesific routes
+Welcome to the **APIService** documentation.
 
-### NHL 10
-.
+This API exposes game data for multiple NHL titles, including:
+- NHL 10
+- NHL 11
+- NHL 14
+- NHL Legacy
 
-### NHL 11
-.
+All endpoints are **read-only**, REST-based, and return **JSON**.
 
-### NHL 14
-.
+---
 
-### NHL Legacy
-.
+## 🌍 Base URL
+
+```text
+https://zamboni.gg
