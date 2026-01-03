@@ -12,7 +12,7 @@ All endpoints are **read-only**, REST-based, and return **JSON**.
 
 ---
 
-## 🌍 Base URL
+## Base URL
 
 ```text
 https://zamboni.gg
